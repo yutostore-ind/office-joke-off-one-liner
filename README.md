@@ -1,6 +1,8 @@
 # office-joke-off-one-liner
 
-[![office-joke-off-one-liner](https://img.shields.io/badge/office--joke--off--one--liner-entry-blue)](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![make.fun · u-pucuys-the-one-sentence-office-joke-off-58c79c87](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/yutostore-ind/office-joke-off-one-liner/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/yutostore-ind/office-joke-off-one-liner/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
 Entry for [The One-Sentence Office Joke-Off](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87) on make.fun — one original office-life joke in a single sentence, under 200 characters, judged head to head by an AI judge on humor, originality and clarity.
 
